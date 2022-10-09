@@ -1,1 +1,1 @@
-Welcome to the software-development-practice wiki!
+# This is the homepage of Software Development Practice
