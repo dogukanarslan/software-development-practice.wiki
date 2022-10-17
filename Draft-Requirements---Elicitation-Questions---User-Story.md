@@ -1,4 +1,4 @@
-# Draft Requirement
+# Draft Requirements
 Build a system that aggregate information from different systems.
 
 1. The system shall store references of contents from different resources.
