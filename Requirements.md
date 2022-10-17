@@ -1,6 +1,17 @@
 # Draft Requirement
 Build a system that aggregate information from different systems.
 
+1. The system shall store references of contents from different resources.
+2. When a user saves a content from any source, the system shall create a reference to the database.
+3. When a user makes a saved content private, the system shall prevent other users to access it.
+4. When a user saves a content to a public list, the system shall send notification to users that subscribed to it.
+5. The system shall allow user to delete saved content.
+6. The system shall allow user to edit saved content.
+7. While edit mode is enabled, the system shall enable editing and deleting current posts.
+8. The system shall allow user to take notes to a saved content.
+9. When the saved content reference is deleted from its original source, the system shall list it as unavailable content.
+10. The system shall check the original source at the end of the day to see if saved contents are still existing.
+
 # Elicitation Questions
 1. Do you store original data or keep a refence of content ? 
 2. What is the most common device type for users ?
@@ -10,6 +21,8 @@ Build a system that aggregate information from different systems.
 6. How do you access content that are only available to limited users ?
 7. Which authenticatoin method are you planning to use ?
 8. How do users interact with each other after saving a content ?
+9. Are you planning to place ads in the system ?
+10. What is your estimated average active user count ?
 
 # Scenario
 ### John the information collector: user scenario
