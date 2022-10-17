@@ -1,6 +1,15 @@
 # Draft Requirement
 Build a system that aggregate information from different systems.
+
 # Elicitation Questions
+1. Do you store original data or keep a refence of content ? 
+2. What is the most common device type for users ?
+3. Can users without authentication access your contents ?
+4. Is there an estimation for the total saved contents ?
+5. Are you focusing on usage as a group or individual usage ?
+6. How do you access content that are only available to limited users ?
+7. Which authenticatoin method are you planning to use ?
+8. How do users interact with each other after saving a content ?
 
 # Scenario
 ### John the information collector: user scenario
