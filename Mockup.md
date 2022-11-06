@@ -1,8 +1,10 @@
-# Initial Design
+# Initial Mockup
 ![Initial Design](https://user-images.githubusercontent.com/52973879/199605753-e7e66154-e54b-4b99-8613-c4457acddbee.png)
 
-# Revised Initial Design
+# Revised Initial Mockup
 ![Pins](https://user-images.githubusercontent.com/52973879/199605826-8735e307-b43b-4140-a81e-bce7298db381.png)
+
+# Pin Detail Mockup
 ![Pin Detail](https://user-images.githubusercontent.com/52973879/199605912-1f90a59a-03d1-457c-9a6d-40a95cbf1fd3.png)
 
 # Log in Page
