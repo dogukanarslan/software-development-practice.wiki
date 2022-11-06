@@ -11,6 +11,7 @@ Build a system that aggregate information from different systems.
 8. The system shall allow user to take notes to a saved content.
 9. When the saved content reference is deleted from its original source, the system shall list it as unavailable content.
 10. The system shall check the original source at the end of the day to see if saved contents are still existing.
+11. The system shall require user password at least 6 characters.
 
 # Elicitation Questions
 1. Do you store original data or keep a refence of content ? 
