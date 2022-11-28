@@ -12,3 +12,5 @@ Build a system that aggregate information from different systems.
 10. The system shall check the original source at the end of the day to see if saved contents are still existing.
 11. The system shall require user password at least 6 characters.
 12. The a user creates an account, the system shall validate if it is a valid email address.
+13. The system shall have reusable components.
+14. The system shall list current user pins and all user pins separately.
