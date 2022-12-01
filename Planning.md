@@ -13,7 +13,7 @@
 - Write elicitation questions
 - Create a user scenario
 
-** Type:** Research, Documentation
+**Type:** Research, Documentation
 
 **Duration:** 5hr
 
