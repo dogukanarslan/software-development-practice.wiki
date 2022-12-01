@@ -15,20 +15,20 @@
 
 ** Type:** Research, Documentation
 
-** Duration:** 5hr
+**Duration:** 5hr
 
 # Week 3
 - Plan main pages of application
 - Initialize a mockup design for screens with Figma
 
-** Type:** Research, Design
+**Type:** Research, Design
 
-** Duration:** 6hr
+**Duration:** 6hr
 
-** Week 4
+# Week 4
 - Read ExpressJS and MongoDB documentations
 - Initialize codebase
 
-** Type:** Research, Development
+**Type:** Research, Development
 
-** Duration:** 10hr
+**Duration:** 10hr
