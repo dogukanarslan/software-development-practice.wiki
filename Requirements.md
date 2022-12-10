@@ -14,3 +14,5 @@ Build a system that aggregate information from different systems.
 12. The a user creates an account, the system shall validate if it is a valid email address.
 13. The system shall have reusable components.
 14. The system shall list current user pins and all user pins separately.
+15. The system shall have like and dislike function for pins.
+16. The system shall allow each post to be liked once by each user.
