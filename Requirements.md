@@ -1,4 +1,4 @@
-Build a system that aggregate information from different systems.
+Build a system that aggregate information from different resources.
 
 1. The system shall store references of contents from different resources.
 2. When a user saves a content from any source, the system shall create a reference to the database.
