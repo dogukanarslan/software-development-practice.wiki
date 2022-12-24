@@ -104,4 +104,4 @@
 
 **Type:** Research, Development, DevOps
 
-**Duration:** 25hr
+**Duration:** 22hr
