@@ -105,3 +105,20 @@
 **Type:** Research, Development, DevOps
 
 **Duration:** 22hr
+
+# Week 13 (December 27)
+- Arrange final deployment
+- Configure EC2 machine to work better
+
+**Type:** Refactor, DevOps, Research
+
+**Duration:** 25hr
+
+# Week 14 (January 3)
+- Prepare report
+- Arrange Wiki Page
+- Complete missing documentation
+
+**Type:** Improvement
+
+**Duration:** 16hr
